@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TAVEN | 일하는 공간의 기본기, 사무용 가구 추천</title>
+<meta name="description" content="타밴(TAVEN)이 고른 사무용 책상·의자·회의 테이블. 써야 하는 이유와 어떤 분께 맞는지 한눈에 비교해 보세요.">
+<meta property="og:title" content="TAVEN | 사무용 가구 추천 3">
+<meta property="og:description" content="책상·의자·회의 테이블, 써야 하는 이유와 추천 대상을 한눈에.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Playfair+Display:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F7F6F2;--ink:#1B1A18;--sub:#5F5B54;--line:#E4E0D8;--accent:#8A6A35;--yellow:#F5D44B;--card:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans KR",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:break-word}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.logo{font-family:"Playfair Display",serif;letter-spacing:.42em;font-size:20px}
+header{position:sticky;top:0;z-index:10;background:rgba(247,246,242,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:999px;font-weight:700;padding:12px 22px;font-size:15px;transition:transform .15s,opacity .15s}
+.btn:active{transform:scale(.97)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-line{border:1.5px solid var(--ink)}
+.btn-sm{padding:8px 16px;font-size:13px}
+.hl{background:linear-gradient(transparent 58%,var(--yellow) 58%)}
+.eyebrow{color:var(--accent);font-weight:700;font-size:14px;letter-spacing:.02em}
+/* hero */
+.hero{padding:48px 0 40px}
+.hero h1{font-size:clamp(32px,7vw,56px);font-weight:900;line-height:1.25;margin:12px 0 16px;letter-spacing:-.02em}
+.hero p.lead{color:var(--sub);font-size:clamp(16px,2.4vw,19px);max-width:560px}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 32px}
+.hero-img{border-radius:24px;overflow:hidden;aspect-ratio:16/10;background:#ddd}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+.hero-grid{display:grid;gap:28px}
+@media(min-width:880px){.hero-grid{grid-template-columns:1fr 1.05fr;align-items:center}.hero{padding:72px 0 56px}}
+/* pains */
+section{padding:56px 0}
+.sec-title{font-size:clamp(26px,5vw,38px);font-weight:900;line-height:1.3;letter-spacing:-.02em;margin:8px 0 26px}
+.pains{display:grid;gap:12px}
+@media(min-width:760px){.pains{grid-template-columns:repeat(3,1fr)}}
+.pain{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:6px}
+.pain .q{font-weight:900;font-size:19px}
+.pain .a{color:var(--sub);font-size:15px}
+.pain .go{margin-top:8px;font-weight:700;font-size:14px;color:var(--accent)}
+/* finder */
+.finder{background:var(--ink);color:#fff;border-radius:28px;padding:32px 22px}
+.finder .sec-title{color:#fff;margin-bottom:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.chip{border:1.5px solid #fff3;color:#fff;background:transparent;border-radius:999px;padding:10px 16px;font:500 15px "Noto Sans KR",sans-serif;cursor:pointer}
+.chip.on{background:var(--yellow);border-color:var(--yellow);color:var(--ink);font-weight:700}
+.answer{background:#ffffff12;border-radius:18px;padding:20px;min-height:96px}
+.answer b{color:var(--yellow)}
+.answer a{display:inline-block;margin-top:10px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+/* product */
+.product{display:grid;gap:26px;padding:56px 0;border-top:1px solid var(--line)}
+@media(min-width:880px){.product{grid-template-columns:1fr 1fr;align-items:start}.product.rev .media{order:2}}
+.media .main{border-radius:24px;overflow:hidden;background:#fff;aspect-ratio:4/3}
+.media .main img{width:100%;height:100%;object-fit:cover}
+.media .main.contain img{object-fit:contain;padding:10px}
+.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.thumbs img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.p-head .name{font-size:clamp(26px,4.6vw,34px);font-weight:900;letter-spacing:-.02em;line-height:1.3;margin:6px 0 4px}
+.p-head .hook{font-size:17px;color:var(--sub)}
+.price{font-size:22px;font-weight:900;color:var(--accent);margin-top:8px}
+.price small{font-size:13px;color:var(--sub);font-weight:500;margin-left:6px}
+.block{margin-top:24px}
+.block h3{font-size:15px;font-weight:900;display:inline-block;background:var(--ink);color:var(--yellow);padding:4px 12px;border-radius:8px;margin-bottom:12px;letter-spacing:.04em}
+.reasons{list-style:none;display:grid;gap:12px;counter-reset:r}
+.reasons li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 16px 16px 58px;position:relative;counter-increment:r}
+.reasons li::before{content:"0" counter(r);position:absolute;left:16px;top:15px;font-weight:900;color:var(--accent);font-size:18px}
+.reasons b{display:block;font-size:17px}
+.reasons span{color:var(--sub);font-size:15px}
+.who{list-style:none;display:grid;gap:8px}
+@media(min-width:560px){.who{grid-template-columns:1fr 1fr}}
+.who li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.who li i{flex:none;width:22px;height:22px;border-radius:50%;background:var(--yellow);display:grid;place-items:center;font-style:normal;font-weight:900;font-size:13px;margin-top:2px}
+.who li b{display:block;font-size:15.5px}
+.who li span{color:var(--sub);font-size:14px}
+table.spec{width:100%;border-collapse:collapse;font-size:15px;border-top:2px solid var(--ink)}
+.spec th{width:84px;text-align:left;color:var(--accent);font-weight:700;padding:11px 0;vertical-align:top}
+.spec td{padding:11px 0;border-bottom:1px solid var(--line)}
+.spec tr th{border-bottom:1px solid var(--line)}
+.p-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+/* shipping */
+.ship{display:grid;gap:12px}
+@media(min-width:760px){.ship{grid-template-columns:repeat(3,1fr)}}
+.ship div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.ship b{display:block;font-size:18px;font-weight:900;margin-bottom:4px}
+.ship span{color:var(--sub);font-size:15px}
+/* final */
+.final{text-align:center;padding:64px 0}
+.final .logo{font-size:30px;display:block;margin-bottom:18px}
+.final p{color:var(--sub);margin:6px 0 26px}
+.final .cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);padding:28px 0 100px;color:#8C877E;font-size:13px;line-height:1.8}
+/* floating */
+.float{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:20;width:calc(100% - 32px);max-width:420px;display:flex;gap:8px;padding:8px;background:var(--ink);border-radius:999px;box-shadow:0 10px 30px #0003}
+.float a{flex:1;text-align:center;color:#fff;font-weight:700;font-size:15px;padding:12px 0;border-radius:999px}
+.float a.y{background:var(--yellow);color:var(--ink)}
+.crop{display:block;overflow:hidden;width:100%}
+.crop img{display:block;max-width:none!important;height:auto!important;aspect-ratio:auto!important;object-fit:fill!important;border-radius:0!important;padding:0!important}
+.hero-img,.media .main{aspect-ratio:auto!important}
+.thumbs .crop{border-radius:14px;aspect-ratio:4/3!important}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="#top">TAVEN</a><a class="btn btn-dark btn-sm" href="https://www.taven.co.kr/" target="_blank" rel="noopener">쇼핑몰 바로가기</a></div></header>
+
+<main id="top">
+<div class="wrap">
+  <div class="hero hero-grid">
+    <div class="reveal">
+      <div class="eyebrow">TAVEN PICK · 사무용 가구 추천</div>
+      <h1>일하는 공간의<br><span class="hl">기본기를 바꾸는</span><br>가구 3가지</h1>
+      <p class="lead">책상, 의자, 회의 테이블. 왜 써야 하는지, 어떤 분께 잘 맞는지 쉽게 정리했어요.</p>
+      <div class="cta">
+        <a class="btn btn-dark" href="#finder">나에게 맞는 제품 찾기</a>
+        <a class="btn btn-line" href="#desk">추천 제품 보기</a>
+      </div>
+    </div>
+    <div class="hero-img reveal"><span class="crop" style="aspect-ratio:1000/630"><img src="https://ecimg.cafe24img.com/pg3682b77372225049/taven/web/upload/NNEditor/20220210/HD-1220A_index_E-1.jpg" alt="유로파 책상 A형이 놓인 사무실" loading="lazy" style="width:100.000%;margin-left:-0.000%;margin-top:-5.000%"></span></div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow reveal">이런 고민 있으셨죠?</div>
+    <h2 class="sec-title reveal">사무실 가구, 막상 고르려면<br>어디서부터 볼지 막막해요</h2>
+    <div class="pains">
+      <a class="pain reveal" href="#desk"><span class="q">"책상 위 전선이 늘 엉켜 있어요"</span><span class="a">선 정리 구멍과 앞가림판이 기본인 책상이면 해결돼요.</span><span class="go">유로파 책상 A형 보기 →</span></a>
+      <a class="pain reveal" href="#chair"><span class="q">"오후만 되면 허리가 아파요"</span><span class="a">몸을 따라가는 등판과 강도 조절이 되는 의자가 필요해요.</span><span class="go">마크 메쉬의자 보기 →</span></a>
+      <a class="pain reveal" href="#table"><span class="q">"직원이 늘 때마다 테이블을 바꿔요"</span><span class="a">이어 붙여 길이를 늘리는 연결형 테이블이면 그대로 써요.</span><span class="go">멜론 연결식 테이블 보기 →</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="finder">
+  <div class="wrap">
+    <div class="finder reveal">
+      <div class="eyebrow" style="color:var(--yellow)">30초 제품 찾기</div>
+      <h2 class="sec-title">지금 어떤 상황이세요?</h2>
+      <div class="chips" role="tablist">
+        <button class="chip on" data-k="open">사무실 오픈·이전</button>
+        <button class="chip" data-k="back">오래 앉아서 일해요</button>
+        <button class="chip" data-k="grow">인원이 늘어나요</button>
+        <button class="chip" data-k="home">재택근무·홈오피스</button>
+        <button class="chip" data-k="edu">교육장·공공기관</button>
+      </div>
+      <div class="answer" id="answer"></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <!-- DESK -->
+  <article class="product" id="desk">
+    <div class="media reveal">
+      <div class="main"><span class="crop" style="aspect-ratio:1000/630"><img src="https://ecimg.cafe24img.com/pg3682b77372225049/taven/web/upload/NNEditor/20220210/HD-1220A_index_E-1.jpg" alt="유로파 책상 A형" loading="lazy" style="width:100.000%;margin-left:-0.000%;margin-top:-5.000%"></span></div>
+      <div class="thumbs"><span class="crop" style="aspect-ratio:495/400"><img src="https://ecimg.cafe24img.com/pg3682b77372225049/taven/web/upload/NNEditor/20220210/HD-1220A_index_C-1.jpg" alt="전선캡" loading="lazy" style="width:202.020%;margin-left:-0.000%;margin-top:-121.212%"></span><span class="crop" style="aspect-ratio:495/398"><img src="https://ecimg.cafe24img.com/pg3682b77372225049/taven/web/upload/NNEditor/20220210/HD-1220A_index_C-1.jpg" alt="앞가림판" loading="lazy" style="width:202.020%;margin-left:-102.020%;margin-top:-10.101%"></span><span class="crop" style="aspect-ratio:495/400"><img src="https://ecimg.cafe24img.com/pg3682b77372225049/taven/web/upload/NNEditor/20220210/HD-1220A_index_C-1.jpg" alt="사각 스틸 다리" loading="lazy" style="width:202.020%;margin-left:-102.020%;margin-top:-121.212%"></span></div>
+    </div>
+    <div class="reveal">
+      <div class="p-head"><div class="eyebrow">사무용 책상</div><div class="name">유로파 책상 A형</div><div class="hook">선 정리부터 다리 가림까지, 기본기가 탄탄한 책상</div><div class="price">107,000원~<small>사이즈·옵션별 상이</small></div></div>
+      <div class="block"><h3>WHY · 써야 하는 이유</h3>
+        <ol class="reasons">
+          <li><b>전선캡으로 깔끔한 정리</b><span>상판의 전선 구멍으로 모니터·노트북 선을 아래로 빼서 책상 위가 깔끔해져요.</span></li>
+          <li><b>앞가림판 기본 포함</b><span>앉아 있는 다리를 앞에서 가려 주고, 책상 구조도 단단하게 잡아줘요.</span></li>
+          <li><b>흔들림 없는 사각 스틸 다리</b><span>정사각형 구조의 철재 다리라 흔들림 없이 튼튼해요.</span></li>
+        </ol></div>
+      <div class="block"><h3>WHO · 이런 분께 추천</h3>
+        <ul class="who">
+          <li><i>✓</i><div><b>직원 책상을 한 번에 맞추는 사무실</b><span>나란히 이어 배치하면 통일감이 생겨요.</span></div></li>
+          <li><i>✓</i><div><b>모니터 2대·서류 작업이 많은 분</b><span>폭 1600~1800mm를 고르면 넉넉해요.</span></div></li>
+          <li><i>✓</i><div><b>대표실·팀장석</b><span>우드 상판 + 블랙 프레임으로 단정하게.</span></div></li>
+          <li><i>✓</i><div><b>재택근무 홈오피스</b><span>폭 1200mm부터 있어 방 한쪽에도 들어가요.</span></div></li>
+        </ul></div>
+      <div class="block"><table class="spec">
+        <tr><th>사이즈</th><td>W1200 / 1400 / 1600 / 1800 × D800 × H720 mm</td></tr>
+        <tr><th>색상</th><td>상판 8가지 × 프레임 2가지(화이트·블랙)</td></tr>
+        <tr><th>구성</th><td>앞가림판 · 전선캡 포함</td></tr>
+      </table></div>
+      <div class="p-cta"><a class="btn btn-dark" href="https://www.taven.co.kr/product/detail.html?product_no=2623" target="_blank" rel="noopener">옵션 보고 구매하기</a></div>
+    </div>
+  </article>
+
+  <!-- CHAIR -->
+  <article class="product rev" id="chair">
+    <div class="media reveal">
+      <div class="main contain"><span class="crop" style="aspect-ratio:880/460"><img src="https://ecimg.cafe24img.com/pg3682b77372225049/taven/web/product/page/g-fus/OFFICE_CHAIR/_EB_A7_88_ED_81_AC-_EB_A9_94_EC_89_AC-_EC_9D_98_EC_9E_90.jpg" alt="마크 메쉬의자" loading="lazy" style="width:113.636%;margin-left:-6.818%;margin-top:-38.636%"></span></div>
+      <div class="thumbs"><span class="crop" style="aspect-ratio:400/400"><img src="https://ecimg.cafe24img.com/pg3682b77372225049/taven/web/product/page/g-fus/OFFICE_CHAIR/_EB_A7_88_ED_81_AC-_EB_A9_94_EC_89_AC-_EC_9D_98_EC_9E_90.jpg" alt="입체 등판" loading="lazy" style="width:250.000%;margin-left:-75.000%;margin-top:-325.000%"></span><span class="crop" style="aspect-ratio:362/266"><img src="https://ecimg.cafe24img.com/pg3682b77372225049/taven/web/product/page/g-fus/OFFICE_CHAIR/_EB_A7_88_ED_81_AC-_EB_A9_94_EC_89_AC-_EC_9D_98_EC_9E_90.jpg" alt="쿠션 좌판과 팔걸이" loading="lazy" style="width:276.243%;margin-left:-31.215%;margin-top:-971.547%"></span><span class="crop" style="aspect-ratio:362/266"><img src="https://ecimg.cafe24img.com/pg3682b77372225049/taven/web/product/page/g-fus/OFFICE_CHAIR/_EB_A7_88_ED_81_AC-_EB_A9_94_EC_89_AC-_EC_9D_98_EC_9E_90.jpg" alt="등판 강도 조절 레버" loading="lazy" style="width:276.243%;margin-left:-31.215%;margin-top:-1051.381%"></span></div>
+    </div>
+    <div class="reveal">
+      <div class="p-head"><div class="eyebrow">사무용 의자</div><div class="name">마크 메쉬의자</div><div class="hook">오래 앉아도 몸을 받쳐 주는 인체공학 의자</div><div class="price">173,000원<small>그린 (다른 컬러는 문의)</small></div></div>
+      <div class="block"><h3>WHY · 써야 하는 이유</h3>
+        <ol class="reasons">
+          <li><b>소파 같은 등·좌판 쿠션</b><span>몸 전체를 감싸 주는 쿠션이라 오래 앉아 있어도 편안해요.</span></li>
+          <li><b>몸을 따라가는 입체 등판</b><span>인체 굴곡에 맞춘 입체 디자인이 등을 고르게 받쳐 줘요.</span></li>
+          <li><b>등판 강도 조절</b><span>체형·체중에 맞게 뒤로 젖혀지는 힘을 조절해 무리 없는 자세를 지켜 줘요.</span></li>
+        </ol></div>
+      <div class="block"><h3>WHO · 이런 분께 추천</h3>
+        <ul class="who">
+          <li><i>✓</i><div><b>하루 대부분을 앉아서 일하는 분</b><span>장시간 업무 피로를 덜어 줘요.</span></div></li>
+          <li><i>✓</i><div><b>여러 직원이 함께 쓰는 사무실</b><span>체형이 달라도 등판 강도를 각자 맞춰요.</span></div></li>
+          <li><i>✓</i><div><b>집에서 오래 앉는 재택근무자</b><span>머리 받침까지 있어 잠깐 기대 쉬기 좋아요.</span></div></li>
+          <li><i>✓</i><div><b>포인트 컬러가 필요한 사무실</b><span>산뜻한 그린이 공간을 밝혀 줘요.</span></div></li>
+        </ul></div>
+      <div class="block"><table class="spec">
+        <tr><th>크기</th><td>W630 × D560 mm (상세페이지 기준)</td></tr>
+        <tr><th>특징</th><td>입체 등판 · 등판 강도 조절 · 머리 받침</td></tr>
+      </table></div>
+      <div class="p-cta"><a class="btn btn-dark" href="https://www.taven.co.kr/product/detail.html?product_no=2533" target="_blank" rel="noopener">자세히 보고 구매하기</a></div>
+    </div>
+  </article>
+
+  <!-- TABLE -->
+  <article class="product" id="table">
+    <div class="media reveal">
+      <div class="main"><span class="crop" style="aspect-ratio:1000/460"><img src="https://ecimg.cafe24img.com/pg3682b77372225049/taven/web/product/page/tofas/TABLE/_EB_A9_9C_EB_A1_A0_EC_97_B0_EA_B2_B0_ED_98_95_ED_9A_8C_EC_9D_98_ED_85_8C_EC_9D_B4_EB_B8_94.jpg" alt="멜론 시리즈 테이블 배치" loading="lazy" style="width:100.000%;margin-left:-0.000%;margin-top:-31.500%"></span></div>
+      <div class="thumbs"><span class="crop" style="aspect-ratio:600/450"><img src="https://ecimg.cafe24img.com/pg3682b77372225049/taven/web/product/page/tofas/TABLE/_EB_A9_9C_EB_A1_A0_EC_97_B0_EA_B2_B0_ED_98_95_ED_9A_8C_EC_9D_98_ED_85_8C_EC_9D_B4_EB_B8_94.jpg" alt="마주 보는 연결 배치" loading="lazy" style="width:166.667%;margin-left:-33.333%;margin-top:-1205.000%"></span><span class="crop" style="aspect-ratio:378/277"><img src="https://ecimg.cafe24img.com/pg3682b77372225049/taven/web/product/page/tofas/TABLE/_EB_A9_9C_EB_A1_A0_EC_97_B0_EA_B2_B0_ED_98_95_ED_9A_8C_EC_9D_98_ED_85_8C_EC_9D_B4_EB_B8_94.jpg" alt="사다리꼴 다리" loading="lazy" style="width:264.550%;margin-left:-32.275%;margin-top:-899.471%"></span><span class="crop" style="aspect-ratio:378/295"><img src="https://ecimg.cafe24img.com/pg3682b77372225049/taven/web/product/page/tofas/TABLE/_EB_A9_9C_EB_A1_A0_EC_97_B0_EA_B2_B0_ED_98_95_ED_9A_8C_EC_9D_98_ED_85_8C_EC_9D_B4_EB_B8_94.jpg" alt="수평 조절다리" loading="lazy" style="width:264.550%;margin-left:-32.275%;margin-top:-1051.058%"></span></div>
+    </div>
+    <div class="reveal">
+      <div class="p-head"><div class="eyebrow">회의용 테이블</div><div class="name">멜론 연결식 회의용 테이블</div><div class="hook">인원에 맞춰 길이를 늘리는 연결형 테이블</div><div class="price">96,000원~<small>사이즈·옵션별 상이</small></div></div>
+      <div class="block"><h3>WHY · 써야 하는 이유</h3>
+        <ol class="reasons">
+          <li><b>이어 붙이는 연결형 구조</b><span>인원이 늘면 같은 테이블을 연결해 길게 쓰거나, 마주 보게 배치할 수 있어요.</span></li>
+          <li><b>하중을 잡아 주는 사다리꼴 다리</b><span>Rhombus 디자인 다리가 무게를 안정적으로 받쳐 심플하면서도 튼튼해요.</span></li>
+          <li><b>바닥이 고르지 않아도 수평</b><span>조절다리로 최대 20mm까지 높이를 맞춰 덜컹거림을 잡아 줘요.</span></li>
+        </ol></div>
+      <div class="block"><h3>WHO · 이런 분께 추천</h3>
+        <ul class="who">
+          <li><i>✓</i><div><b>작은 회의실·미팅 공간</b><span>필요한 길이만큼 골라 딱 맞게.</span></div></li>
+          <li><i>✓</i><div><b>인원이 늘어나는 스타트업</b><span>처음엔 1~2개, 늘면 추가 연결.</span></div></li>
+          <li><i>✓</i><div><b>교육장·세미나실·공공기관</b><span>같은 테이블을 여러 개 나란히.</span></div></li>
+          <li><i>✓</i><div><b>마주 보는 팀 자리</b><span>책상처럼 놓아 바로 소통해요.</span></div></li>
+        </ul></div>
+      <div class="block"><table class="spec">
+        <tr><th>사이즈</th><td>W1200 / 1400 / 1600 × D600 × H720 mm</td></tr>
+        <tr><th>상판</th><td>원목 무늬 · 콘크리트 · 화이트</td></tr>
+        <tr><th>다리</th><td>화이트 · 블랙</td></tr>
+      </table></div>
+      <div class="p-cta"><a class="btn btn-dark" href="https://www.taven.co.kr/product/detail.html?product_no=2539" target="_blank" rel="noopener">옵션 보고 구매하기</a></div>
+    </div>
+  </article>
+</div>
+
+<section style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="eyebrow reveal">배송 안내</div>
+    <h2 class="sec-title reveal">주문부터 받기까지</h2>
+    <div class="ship">
+      <div class="reveal"><b>전국 택배 배송</b><span>산간·도서 지역은 추가 비용이 생길 수 있어요.</span></div>
+      <div class="reveal"><b>5만 원 이상 무료배송</b><span>5만 원 미만은 배송비 2,500원이에요.</span></div>
+      <div class="reveal"><b>3~7일 소요</b><span>입금 확인 후 출고되며, 상품에 따라 달라질 수 있어요.</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap final reveal">
+  <span class="logo">TAVEN</span>
+  <h2 class="sec-title" style="margin:0">일하는 공간, 타밴과 함께 정리해 보세요</h2>
+  <p>궁금한 점은 인스타그램 DM으로 편하게 물어보세요.</p>
+  <div class="cta">
+    <a class="btn btn-dark" href="https://www.taven.co.kr/" target="_blank" rel="noopener">쇼핑몰에서 전체 제품 보기</a>
+    <a class="btn btn-line" href="https://ig.me/m/taven_office" target="_blank" rel="noopener">인스타 DM 문의</a>
+  </div>
+</div>
+</main>
+
+<footer><div class="wrap">
+  <div class="logo" style="font-size:15px;margin-bottom:8px;color:var(--ink)">TAVEN</div>
+  상호 TAVEN · 대표 박태하 · 사업자등록번호 641-42-01038<br>
+  부산광역시 서구 구덕로150번길 15-12, 1층<br>
+  Instagram <a href="https://www.instagram.com/taven_office/" target="_blank" rel="noopener">@taven_office</a> · <a href="https://www.taven.co.kr/" target="_blank" rel="noopener">www.taven.co.kr</a><br>
+  © TAVEN. All rights reserved.
+</div></footer>
+
+<nav class="float">
+  <a class="y" href="#finder">내게 맞는 제품</a>
+  <a href="https://www.taven.co.kr/" target="_blank" rel="noopener">쇼핑몰 가기</a>
+</nav>
+
+<script>
+const A={
+ open:'사무실을 새로 꾸민다면 <b>유로파 책상 A형</b>으로 직원 자리를 통일하고, 회의 공간에는 <b>멜론 연결식 테이블</b>을 더해 보세요.<br><a href="#desk">유로파 책상 보기 →</a>',
+ back:'오래 앉아 있다면 의자부터 바꾸는 게 체감이 커요. 입체 등판과 등판 강도 조절이 되는 <b>마크 메쉬의자</b>를 추천해요.<br><a href="#chair">마크 메쉬의자 보기 →</a>',
+ grow:'인원이 계속 늘어난다면 이어 붙여 쓰는 <b>멜론 연결식 회의용 테이블</b>이 좋아요. 처음엔 1~2개로 시작하세요.<br><a href="#table">멜론 테이블 보기 →</a>',
+ home:'재택근무라면 폭 1200mm부터 있는 <b>유로파 책상 A형</b>과, 오래 앉아도 편한 <b>마크 메쉬의자</b> 조합을 추천해요.<br><a href="#chair">마크 메쉬의자 보기 →</a>',
+ edu:'교육장·세미나실에는 같은 테이블을 여러 개 나란히 놓기 좋은 <b>멜론 연결식 회의용 테이블</b>이 잘 맞아요.<br><a href="#table">멜론 테이블 보기 →</a>'};
+const ans=document.getElementById('answer');
+function show(k){ans.innerHTML=A[k];document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c.dataset.k===k));}
+document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>show(c.dataset.k)));show('open');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
